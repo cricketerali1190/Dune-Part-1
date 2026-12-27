@@ -1,0 +1,7 @@
+{
+  "name": "Dune: The Fall of House Atreides",
+  "description": "Cinematic open-world 3D action-adventure mobile game based on Dune (2021).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
